@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MUAY THAI ELITE - RAW POWER</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#e5e2e1",
+                    "primary": "#ffb4a8",
+                    "on-secondary-container": "#bab8b9",
+                    "secondary-fixed": "#e5e2e3",
+                    "on-primary-fixed-variant": "#930100",
+                    "surface-tint": "#ffb4a8",
+                    "secondary-container": "#49494a",
+                    "surface-container-highest": "#353534",
+                    "on-tertiary-container": "#2a2a2b",
+                    "on-primary-container": "#5c0000",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "on-tertiary-fixed-variant": "#474648",
+                    "inverse-primary": "#c00100",
+                    "on-secondary-fixed": "#1b1b1c",
+                    "secondary": "#c8c6c7",
+                    "background": "#0F0F0F",
+                    "on-primary-fixed": "#410000",
+                    "primary-fixed": "#ffdad4",
+                    "surface-container-high": "#2a2a2a",
+                    "surface-container": "#201f1f",
+                    "on-error": "#690005",
+                    "on-tertiary-fixed": "#1b1b1c",
+                    "on-error-container": "#ffdad6",
+                    "surface-bright": "#3a3939",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-variant": "#353534",
+                    "on-primary": "#690100",
+                    "on-tertiary": "#303031",
+                    "error": "#ffb4ab",
+                    "tertiary": "#c8c6c7",
+                    "error-container": "#93000a",
+                    "outline-variant": "#603e39",
+                    "secondary-fixed-dim": "#c8c6c7",
+                    "on-secondary": "#303031",
+                    "surface-dim": "#131313",
+                    "inverse-on-surface": "#313030",
+                    "outline": "#b18780",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface-variant": "#ebbbb4",
+                    "tertiary-fixed-dim": "#c8c6c7",
+                    "surface-container-low": "#1c1b1b",
+                    "on-background": "#e5e2e1",
+                    "surface": "#131313",
+                    "primary-container": "#ff5540",
+                    "tertiary-container": "#929091",
+                    "on-secondary-fixed-variant": "#474647",
+                    "tertiary-fixed": "#e4e2e3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin": "32px",
+                    "container-max": "1280px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Lexend"],
+                    "headline-lg": ["Lexend"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Lexend"],
+                    "label-bold": ["Lexend"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>.noise-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAmQ5LSWU3ZFnmL-OpjEfleApoF6eXfdjCawXt8ypQ_MpEzhEK_k2YQ_4tTN1AYw2pPMnkHTfKHH9kIReFCvvezE9f-OIgM3HhjbrEAGcTaFLcxYM2nDyVur9Aq-ty6mfGW-bVzEVbtIvkmEVIKCr0JlsPTymWnqQi_Zr3t0gEMbiuebCHl7_n-mrmB360ajBI78Jynwy8l0pFEU6hWaahdwGg7yuD57WiKWTwJSHCFsu44jpZlk4qULYmo5Nk5pJeTPw92kspnGGUf);
+    opacity: 0.05
+    }
+.text-stroke {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+    color: transparent
+    }
+.btn-primary-shadow {
+    box-shadow: 4px 4px 0 #D40000
+    }
+.btn-primary-shadow:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 #D40000
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-4 bg-[#0F0F0F] bg-opacity-90 backdrop-blur-md z-50 border-b border-red-600 font-['Lexend'] font-black uppercase tracking-tighter">
+<div class="text-2xl font-black text-white italic">MUAY THAI ELITE</div>
+<div class="hidden md:flex gap-8">
+<a class="text-red-600 border-b-2 border-red-600 pb-1 hover:text-red-500 transition-colors duration-200" href="#about">О НАС</a>
+<a class="text-white hover:text-red-500 transition-colors duration-200" href="#trainers">ТРЕНЕРЫ</a>
+<a class="text-white hover:text-red-500 transition-colors duration-200" href="#schedule">РАСПИСАНИЕ</a>
+<a class="text-white hover:text-red-500 transition-colors duration-200" href="#pricing">ЦЕНЫ</a>
+<a class="text-white hover:text-red-500 transition-colors duration-200" href="#contacts">КОНТАКТЫ</a>
+</div>
+<button class="bg-[#FF0000] text-white px-6 py-2 text-label-bold font-label-bold transition-all active:scale-95 duration-100 uppercase">ЗАПИСАТЬСЯ</button>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover grayscale brightness-50" data-alt="A cinematic, low-key photograph of two professional Muay Thai fighters clinching in a dark, atmospheric boxing gym. The lighting is harsh and dramatic, highlighting sweat and muscle definition. The background is deep black with subtle hints of red industrial equipment. The overall mood is intense, disciplined, and elite, reflecting a high-performance combat sports environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzCbz8YhC1At_EH5No6xWOrca_NxQ-5ntyJHXDT6LFH-u8g5T6Oh4yTUEx37iP16SWiu15jaJ6ITlzGcLwnV7EmemKnB5xy4u4oqlQ_4FM6IKXgHzerWwPRWJVCXf1pWAXhlkEhkqPtpOFvRp6RNtb9ZJYwScIOx12wjM2ICJSsSRUMaDyuN2Sa1Op4oV0dYmYSCs1lI-_a4lFZYZHgbdl6MhXdXwkEl2iS9TGncWgzvS_dpENLoy0H5Pt4XCB2nWgTBqb0Zd2y_eV"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent opacity-80"></div>
+</div>
+<div class="relative z-10 px-8 md:px-32 max-w-6xl">
+<h1 class="font-headline-xl text-headline-xl uppercase mb-4 leading-none">
+<span class="block text-white">СИЛА.</span>
+<span class="block text-primary-container">ДИСЦИПЛИНА.</span>
+<span class="block text-white">УВАЖЕНИЕ.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary-fixed max-w-xl mb-8 leading-relaxed">
+                Профессиональная подготовка по тайскому боксу для тех, кто готов выйти за пределы своих возможностей. Элитный клуб, где закаляется характер.
+            </p>
+<div class="flex gap-4">
+<button class="bg-[#FF0000] text-white px-10 py-4 text-label-bold font-label-bold btn-primary-shadow transition-all uppercase">ЗАПИСАТЬСЯ</button>
+<button class="border-2 border-red-600 text-white px-10 py-4 text-label-bold font-label-bold hover:bg-red-600/10 transition-all uppercase">УЗНАТЬ БОЛЬШЕ</button>
+</div>
+</div>
+<div class="absolute right-0 bottom-0 p-8 hidden lg:block opacity-20 select-none">
+<span class="text-[180px] font-black italic text-stroke uppercase leading-none">ELITE</span>
+</div>
+</header>
+<!-- About Section (Path of the Warrior) -->
+<section class="py-24 px-8 md:px-32 relative overflow-hidden bg-surface-container-lowest" id="about">
+<div class="noise-overlay absolute inset-0"></div>
+<div class="container mx-auto grid md:grid-cols-2 gap-16 items-center relative z-10">
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase mb-8 flex items-center gap-4">
+<span class="w-12 h-1 bg-red-600"></span>
+                    ПУТЬ ВОИНА
+                </h2>
+<div class="space-y-6 font-body-lg text-body-lg text-on-secondary-container">
+<p>
+                        Муай Тай — это не просто спорт, это философия самосовершенствования. В нашем зале мы не просто учим технике ударов, мы воспитываем ментальную стойкость и дисциплину.
+                    </p>
+<p>
+                        Мы создали сообщество единомышленников, где каждый — от новичка до профессионального бойца — находит поддержку и мотивацию для ежедневного роста. Наш подход основан на вековых традициях Таиланда и современных методиках функционального тренинга.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-8">
+<div>
+<span class="block font-headline-md text-headline-md text-primary-container">500+</span>
+<span class="text-label-bold uppercase text-on-surface">Учеников</span>
+</div>
+<div>
+<span class="block font-headline-md text-headline-md text-primary-container">12</span>
+<span class="text-label-bold uppercase text-on-surface">Про-Тренеров</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-full h-full border-2 border-red-600 z-0"></div>
+<img alt="" class="w-full h-[500px] object-cover relative z-10 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close-up of a Muay Thai fighter's hands being wrapped with traditional red cotton wraps in a dark training hall. The lighting focuses on the texture of the fabric and the intensity of the preparation. The background shows blurred silhouettes of heavy bags and training equipment. Monochromatic industrial aesthetic with sharp red highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSjAP8MgEcOjtQOAsMGFOIn44Yg2eyf4L3Hkb-ikJ5oa_bk7nCjOeZy8tji8irEhZBg-R2yaxIDLaW_cz1MVhPLxihD30O0snFKdkrxscV53QEwQMypyEJ1QvHXnV1kI0V2h4WcAZEM-fRBLmi__TXqeTaS2bz96eSOfL-oN0eeoUFo9q9eJgge3U0MnRbBgpKhVmpIqYDKgyLrf8HO-9qe6BTJ908QU_XqjKbN0Mz4u31VRls9EyABYdouoGmGRS9Msmn0tMjNome"/>
+</div>
+</div>
+</section>
+<!-- Trainers Section -->
+<section class="py-24 px-8 md:px-32 bg-background" id="trainers">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-16 text-center">НАШИ ТРЕНЕРЫ</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Trainer 1 -->
+<div class="group relative bg-[#1A1A1B] border border-surface-container-highest p-4 transition-all hover:border-red-600">
+<div class="relative overflow-hidden h-[400px] mb-6">
+<img alt="" class="w-full h-full object-cover grayscale transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" data-alt="A portrait of a male Muay Thai head coach, standing in a dark gym setting. He has an intense, focused expression, wearing professional combat gear. The lighting is dramatic, coming from the side to emphasize strength and authority. The background is a dark gym with a subtle concrete texture and red accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHk7_3dTBp9Hkhndn-kQVATmeZgwEcePIpFEViSu9Sjrf5vEszCVcK07Ac1g576w2VPBLefNaQbFPHGcAgu6zufih1FWerntqptdTuStN8gCTfSjQ4tOpB5YpzXyvJpnCcspbNNduXOOQHAwDPwUClSwlt6UiiKvs-bJdoWsc3S3cZa_uaq0FVIiZUnQZbwpBoK2XMMZXyzpoO0g_cBI0bKTa_5uF6mCcKXB2tsuh4JqDCxAMNO8j4Y6ASnJhNC-SJFRKU9JKmAA3-"/>
+<div class="absolute bottom-0 left-0 bg-red-600 text-white px-4 py-2 text-label-bold uppercase">Head Coach</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Алексей "Тигр" Петров</h3>
+<p class="text-red-600 text-label-bold uppercase mb-4">Мастер спорта международного класса</p>
+<p class="text-on-secondary-container text-body-md line-clamp-3">
+                    Двукратный чемпион Европы, 15 лет тренерского стажа. Подготовил 5 чемпионов страны среди юниоров.
+                </p>
+</div>
+<!-- Trainer 2 -->
+<div class="group relative bg-[#1A1A1B] border border-surface-container-highest p-4 transition-all hover:border-red-600">
+<div class="relative overflow-hidden h-[400px] mb-6">
+<img alt="" class="w-full h-full object-cover grayscale transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" data-alt="A portrait of a female Muay Thai trainer in a professional athletic pose. She looks powerful and determined, with hand wraps on. The setting is a minimalist, industrial martial arts studio with cool dark gray tones and vibrant red lighting in the background. The aesthetic is professional and high-intensity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwg8zuT3BS3m4a98tWI0VBx8jH32P4chFktd_bOTeBdgV_sRRkuPrzTRaAX-AR26X9OPP9GExB7PToYxw075Lq04l7A2SWi9ALcROdNyE8RvxtAMadng2K3ROi8ReABHgR1i6vv8sS9Eo7475ItuQbfJmUZJeVxSNEfztiCXUvKMvDqsbCSkD3LPLAC-ROFMtyOo9722o5cj96nOlPJ-FYXTwxuRMQpLDp-4w0ODsgLN1roh7VmG1dqSuPOAbduZ0_9V4AKzSNe0o1"/>
+<div class="absolute bottom-0 left-0 bg-red-600 text-white px-4 py-2 text-label-bold uppercase">Pro Fighter</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Елена Воронова</h3>
+<p class="text-red-600 text-label-bold uppercase mb-4">Мастер спорта</p>
+<p class="text-on-secondary-container text-body-md line-clamp-3">
+                    Специалист по женскому самообороне и функциональному тренингу. 8 лет в профессиональном ринге.
+                </p>
+</div>
+<!-- Trainer 3 -->
+<div class="group relative bg-[#1A1A1B] border border-surface-container-highest p-4 transition-all hover:border-red-600">
+<div class="relative overflow-hidden h-[400px] mb-6">
+<img alt="" class="w-full h-full object-cover grayscale transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" data-alt="A portrait of a seasoned Muay Thai master, his face showing years of experience and discipline. He is wearing a traditional mongkhon on his head. The lighting is very warm and cinematic, casting deep shadows in a traditional training hall. The style is industrial brutalism mixed with cultural heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDskuAgsYnaEOlOOYuvxjnaRhK_lIJpONuJoFYJbMqucjuqwEg3Y0cGJw_tA-08vr59d2zqkbxEPiOkzzl6lR62ckTxOqC6cqAhhKzRomHJ672Yy--qGcE_YiiHlWIpgBCV6zHpYldCWi4ZLfYOQZmzMUochX_Tj72TmDiB-mRsvvDnJJWVLCpwQ4Mv7F02v5yNqM6haPAq3FCg2Au0UWCAEPwaRfLNeIn2RkmPRt701UoViNU_3Kvjx4MqOgP7llu9XYjb-5kdDSnN"/>
+<div class="absolute bottom-0 left-0 bg-red-600 text-white px-4 py-2 text-label-bold uppercase">Technical Lead</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Михаил Кузнецов</h3>
+<p class="text-red-600 text-label-bold uppercase mb-4">Черный пратьят</p>
+<p class="text-on-secondary-container text-body-md line-clamp-3">
+                    Эксперт по технике клинча и локтей. Обучался непосредственно в лагерях Пхукета и Бангкока.
+                </p>
+</div>
+</div>
+</section>
+<!-- Schedule Section -->
+<section class="py-24 px-8 md:px-32 bg-surface-container-low" id="schedule">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-16">РАСПИСАНИЕ</h2>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse border border-surface-container-highest font-['Lexend']">
+<thead>
+<tr class="bg-red-600 text-white">
+<th class="p-4 border border-red-700 uppercase">ВРЕМЯ</th>
+<th class="p-4 border border-red-700 uppercase">ПН</th>
+<th class="p-4 border border-red-700 uppercase">ВТ</th>
+<th class="p-4 border border-red-700 uppercase">СР</th>
+<th class="p-4 border border-red-700 uppercase">ЧТ</th>
+<th class="p-4 border border-red-700 uppercase">ПТ</th>
+<th class="p-4 border border-red-700 uppercase">СБ</th>
+<th class="p-4 border border-red-700 uppercase">ВС</th>
+</tr>
+</thead>
+<tbody class="text-center">
+<tr class="bg-surface-container">
+<td class="p-6 border border-surface-container-highest font-bold">08:00 - 10:00</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">PRO ГРУППА</td>
+<td class="p-6 border border-surface-container-highest">-</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">PRO ГРУППА</td>
+<td class="p-6 border border-surface-container-highest">-</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">PRO ГРУППА</td>
+<td class="p-6 border border-surface-container-highest">ИНТЕНСИВ</td>
+<td class="p-6 border border-surface-container-highest">ВЫХОДНОЙ</td>
+</tr>
+<tr class="bg-surface-container-low">
+<td class="p-6 border border-surface-container-highest font-bold">16:00 - 18:00</td>
+<td class="p-6 border border-surface-container-highest">ДЕТИ</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">ДЕТИ</td>
+<td class="p-6 border border-surface-container-highest">ДЕТИ</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">ДЕТИ</td>
+<td class="p-6 border border-surface-container-highest">ДЕТИ</td>
+<td class="p-6 border border-surface-container-highest">-</td>
+<td class="p-6 border border-surface-container-highest">ВЫХОДНОЙ</td>
+</tr>
+<tr class="bg-surface-container">
+<td class="p-6 border border-surface-container-highest font-bold">19:00 - 21:00</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">НОВИЧКИ</td>
+<td class="p-6 border border-surface-container-highest">ОБЩАЯ</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">НОВИЧКИ</td>
+<td class="p-6 border border-surface-container-highest">ОБЩАЯ</td>
+<td class="p-6 border border-surface-container-highest border-l-4 border-l-red-600">НОВИЧКИ</td>
+<td class="p-6 border border-surface-container-highest">СПАРРИНГИ</td>
+<td class="p-6 border border-surface-container-highest">ВЫХОДНОЙ</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-24 px-8 md:px-32 bg-background" id="pricing">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-16 text-center">ТАРИФЫ</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Plan 1 -->
+<div class="p-8 border border-surface-container-highest bg-[#1A1A1B] flex flex-col items-start transition-all hover:scale-[1.02] hover:border-red-600">
+<span class="text-label-bold uppercase text-red-600 mb-4">СТАРТ</span>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-headline-xl text-headline-xl">5500</span>
+<span class="text-body-md uppercase">₽/мес</span>
+</div>
+<ul class="space-y-4 mb-10 font-body-md text-on-secondary-container flex-grow">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> 8 тренировок в месяц</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Групповые занятия</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Раздевалка и душ</li>
+</ul>
+<button class="w-full border border-red-600 py-3 font-label-bold uppercase hover:bg-red-600 transition-all">ВЫБРАТЬ</button>
+</div>
+<!-- Plan 2 (Featured) -->
+<div class="p-8 border-2 border-red-600 bg-surface-container-high flex flex-col items-start relative transition-all scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-red-600 text-white px-4 py-1 text-[10px] font-black uppercase tracking-widest">ПОПУЛЯРНЫЙ</div>
+<span class="text-label-bold uppercase text-red-600 mb-4">ПРОФИ</span>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-headline-xl text-headline-xl">8500</span>
+<span class="text-body-md uppercase">₽/мес</span>
+</div>
+<ul class="space-y-4 mb-10 font-body-md text-on-secondary-container flex-grow">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span> 12 тренировок в месяц</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span> Доступ в тренажерный зал</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span> Участие в семинарах</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span> Индивидуальный план питания</li>
+</ul>
+<button class="w-full bg-red-600 py-3 font-label-bold uppercase text-white hover:bg-red-700 transition-all">ВЫБРАТЬ</button>
+</div>
+<!-- Plan 3 -->
+<div class="p-8 border border-surface-container-highest bg-[#1A1A1B] flex flex-col items-start transition-all hover:scale-[1.02] hover:border-red-600">
+<span class="text-label-bold uppercase text-red-600 mb-4">БЕЗЛИМИТ</span>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="font-headline-xl text-headline-xl">12000</span>
+<span class="text-body-md uppercase">₽/мес</span>
+</div>
+<ul class="space-y-4 mb-10 font-body-md text-on-secondary-container flex-grow">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Неограниченно тренировок</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Все филиалы сети</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Заморозка абонемента</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-red-600" data-icon="check_circle">check_circle</span> Приоритетная запись</li>
+</ul>
+<button class="w-full border border-red-600 py-3 font-label-bold uppercase hover:bg-red-600 transition-all">ВЫБРАТЬ</button>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-8 md:px-32 bg-surface-container-lowest" id="contacts">
+<div class="grid md:grid-cols-2 gap-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase mb-12">СВЯЖИТЕСЬ С НАМИ</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-red-600 mt-1" data-icon="location_on">location_on</span>
+<div>
+<p class="font-label-bold uppercase mb-1">АДРЕС</p>
+<p class="text-on-secondary-container">ул. Боевых Искусств, 24, Москва, Россия</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-red-600 mt-1" data-icon="call">call</span>
+<div>
+<p class="font-label-bold uppercase mb-1">ТЕЛЕФОН</p>
+<p class="text-on-secondary-container">+7 (495) 123-45-67</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-red-600 mt-1" data-icon="mail">mail</span>
+<div>
+<p class="font-label-bold uppercase mb-1">EMAIL</p>
+<p class="text-on-secondary-container">info@muaythaielite.ru</p>
+</div>
+</div>
+</div>
+<div class="mt-12 grayscale hover:grayscale-0 transition-all duration-500 border border-surface-container-highest h-64 overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover" data-alt="A stylized minimalist map visualization showing a city grid with a single vibrant red pin marking the location of the gym. The map is designed in deep dark tones with light gray streets and no unnecessary labels, creating a clean, professional aesthetic that fits the gym's high-end brutalist branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNlqhTauB_GNT_phLVFN1fPPMFScd5wJDB-R6ljarIQETCsCFGunURRWqovrfPJGIGum_VvuILXMY6f2Toqkz1y08MQU-7ThyM0MLrIm8GRVOCG1CdDl7co-hgYQOzr_MiEk_IAxAVlsv6ja7FhrD8Ruf253EzLlcYvtw8PHU39Ml2ahGHIyGOMZWSXs7WXCVlnZBvldnizIq_5NpwlFMmSMTwD-vvMkzSoU_Q7DqfFwspKCOn9aRW002qhYwRnI8Jjp5ofG8wbhmg"/>
+</div>
+</div>
+<div class="bg-[#1A1A1B] p-10 border border-surface-container-highest">
+<form class="space-y-6">
+<div>
+<label class="font-label-bold text-label-bold uppercase block mb-2 text-on-surface">ИМЯ</label>
+<input class="w-full bg-background border border-surface-container-highest focus:border-red-600 focus:ring-0 text-white p-4 transition-all" placeholder="ВАШЕ ИМЯ" type="text"/>
+</div>
+<div>
+<label class="font-label-bold text-label-bold uppercase block mb-2 text-on-surface">ТЕЛЕФОН</label>
+<input class="w-full bg-background border border-surface-container-highest focus:border-red-600 focus:ring-0 text-white p-4 transition-all" placeholder="+7 (___) ___-__-__" type="tel"/>
+</div>
+<div>
+<label class="font-label-bold text-label-bold uppercase block mb-2 text-on-surface">СООБЩЕНИЕ</label>
+<textarea class="w-full bg-background border border-surface-container-highest focus:border-red-600 focus:ring-0 text-white p-4 transition-all" placeholder="ХОЧУ НА ПРОБНУЮ ТРЕНИРОВКУ" rows="4"></textarea>
+</div>
+<button class="w-full bg-red-600 text-white py-4 font-label-bold uppercase btn-primary-shadow" type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#0F0F0F] border-t-4 border-red-600 flex flex-col md:flex-row justify-between items-center px-12 py-12 gap-8 font-['Lexend'] text-xs font-light tracking-widest uppercase">
+<div class="text-lg font-black text-red-600">MUAY THAI ELITE</div>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-red-600 transition-all focus:underline decoration-red-600" href="#about">О НАС</a>
+<a class="text-gray-500 hover:text-red-600 transition-all focus:underline decoration-red-600" href="#trainers">ТРЕНЕРЫ</a>
+<a class="text-gray-500 hover:text-red-600 transition-all focus:underline decoration-red-600" href="#schedule">РАСПИСАНИЕ</a>
+<a class="text-gray-500 hover:text-red-600 transition-all focus:underline decoration-red-600" href="#pricing">ЦЕНЫ</a>
+<a class="text-gray-500 hover:text-red-600 transition-all focus:underline decoration-red-600" href="#contacts">КОНТАКТЫ</a>
+</div>
+<div class="text-gray-500">© 2024 MUAY THAI ELITE. RAW POWER. RELENTLESS DISCIPLINE.</div>
+</footer>
+</body></html>
